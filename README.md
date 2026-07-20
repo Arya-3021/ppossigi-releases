@@ -2,7 +2,7 @@
 
 오래 앉아 있는 시간을 알아채고 짧은 스트레칭을 알려주는 macOS 메뉴바 앱입니다.
 
-[**뽀시기 0.3.0 다운로드**](https://github.com/Arya-3021/ppossigi-releases/raw/refs/heads/main/downloads/Ppossigi_0.3.0_aarch64.dmg)
+[**뽀시기 0.3.1 다운로드**](https://github.com/Arya-3021/ppossigi-releases/raw/refs/heads/main/downloads/Ppossigi_0.3.1_aarch64.dmg)
 
 > 현재 Apple Silicon Mac용 공개 베타입니다. Apple 공증 전 빌드라 처음 실행할 때 macOS 보안 확인이 필요합니다.
 
@@ -14,11 +14,17 @@
 
 ## 설치 방법
 
-1. 위 다운로드 버튼을 눌러 `Ppossigi_0.3.0_aarch64.dmg`를 받습니다.
+1. 위 다운로드 버튼을 눌러 `Ppossigi_0.3.1_aarch64.dmg`를 받습니다.
 2. DMG를 열고 `Ppossigi.app`을 `Applications` 폴더로 옮깁니다.
 3. 응용 프로그램 폴더에서 `Ppossigi`를 실행합니다.
 4. 처음 설정에서 휴식 주기와 스트레칭 길이를 선택합니다.
 5. 재부팅 후에도 알림을 받으려면 `로그인 시 자동 실행`을 켭니다.
+
+## 0.3.1 변경사항
+
+- 앱을 다시 실행하거나 Mac이 절전 모드에서 깨어나면 현재 알림 카운트다운을 새로 시작합니다.
+- 절전 중 지난 시간 때문에 앱을 열자마자 알림이 울리는 문제를 막았습니다.
+- 휴식 주기, 스트레칭 루틴, 완료 기록은 그대로 유지합니다.
 
 ## 처음 실행이 차단될 때
 
@@ -34,7 +40,7 @@
 
 ```text
 SHA-256
-d50aad3d93db50b3ddb27edae73652a87b1646d2b31c4aa7cdbfbf364ccd7b62
+dcd6ba016e27134aa466f28a4325126f5b96956910968bb1403cb515b8aff87a
 ```
 
 소스 코드는 별도의 비공개 저장소에서 관리합니다. 이 저장소는 공식 설치 파일과 설치 안내만 제공합니다.

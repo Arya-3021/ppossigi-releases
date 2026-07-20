@@ -2,7 +2,7 @@
 
 오래 앉아 있는 시간을 알아채고 짧은 스트레칭을 알려주는 macOS 메뉴바 앱입니다.
 
-[**뽀시기 0.3.0 다운로드**](https://github.com/Arya-3021/ppossigi-releases/releases/download/v0.3.0/Ppossigi_0.3.0_aarch64.dmg)
+[**뽀시기 0.3.0 다운로드**](https://github.com/Arya-3021/ppossigi-releases/raw/refs/heads/main/downloads/Ppossigi_0.3.0_aarch64.dmg)
 
 > 현재 Apple Silicon Mac용 공개 베타입니다. Apple 공증 전 빌드라 처음 실행할 때 macOS 보안 확인이 필요합니다.
 
